@@ -66,4 +66,7 @@ object Build : BuildType({
         vcs {
         }
     }
+    artifactRules = "target/*.jar"
+
+
 })
